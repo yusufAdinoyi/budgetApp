@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #f2f2f2;
+}
+.container{
+    max-width: 80%;
+    margin: auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h2{
+    color: green;
+    text-align: center;
+    margin: .5rem 0;
+}
+
+.summary{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.2rem;
+}
+.card{
+    background: green;
+    color: #fff;
+    width: 30%;
+    text-align: center;
+    border-radius: 6px;
+    padding: 15px;
+}
+.card h4{margin: .3rem 0;}
+
+
+input, select{
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+}
+button{
+    background-color: green;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td{
+    border: 1px solid #ccc;
+    padding: 4px;
+    text-align: center;
+}
+th{
+    background: green;
+    color: #fff;
+}
+.delete{
+    background-color: red;
+    color: #fff;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.message{margin: .4rem 0;}
+.success{color: green;}
+.error{color: red;}
+
+.nodata{
+    text-align: center;
+}

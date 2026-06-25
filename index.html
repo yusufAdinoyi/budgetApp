@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Online Budget App</title>
+</head>
+<body>
+    <div class="container">
+        <!-- Summary Session -->
+        <h2>Budget Planning App</h2>
+        <div class="summary">
+            <div class="card">
+                <h4>Total Income</h4>
+                <p id="income">$0</p>
+            </div>
+            <div class="card">
+                <h4>Total Expenses</h4>
+                <p id="expense">$0</p>
+            </div>
+            <div class="card">
+                <h4>Net Balance</h4>
+                <p id="balance">$0</p>
+            </div>
+        </div>
+
+        <!-- FORM SESSION -->
+        <label>Description</label>
+        <input type="text" id="desc">
+
+        <label>Amount</label>
+        <input type="number" id="amount">
+
+        <label>Type</label>
+        <select id="type">
+            <option value="Income">Income</option>
+            <option value="Expense">Expense</option>
+        </select>
+
+        <button onclick="addTransaction()">Add Transaction</button>
+        <div class="message"></div>
+
+        <!-- Table session -->
+         <table>
+            <thead>
+                <th>Date</th>
+                <th>Description</th>
+                <th>Type</th>
+                <th>Amount</th>
+                <th>Action</th>
+            </thead>
+            <tbody id="tableBody">
+                <tr>
+                    <td>23/06/2026</td>
+                    <td>Sales of Items</td>
+                    <td>Income</td>
+                    <td>5000</td>
+                    <td>
+                        <button class="delete" onclick="deleteData()">Delete</button>
+                    </td>
+                </tr>
+            </tbody>
+         </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
